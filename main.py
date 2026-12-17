@@ -1,5 +1,9 @@
 """Futoshiki Blitz solver.
 
+Contract: one batch file in, one answer file out; every puzzle has
+exactly one solution, and the output is that solution's numbers in
+input order, N lines of N space-separated integers per puzzle.
+
 Reads the batch from the only file in $MAKEFUN_INPUT_DIR (fallback /input)
 and writes the solved grids to $MAKEFUN_OUTPUT_DIR/<id>.out (fallback
 /output), in input order. Standard input is not used when an input file
